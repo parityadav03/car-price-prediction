@@ -1,0 +1,5 @@
+notebook/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+car data.csv

@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f4f8;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.container {
+    background: white;
+    border-radius: 16px;
+    padding: 2.5rem;
+    max-width: 680px;
+    width: 100%;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    color: #1a202c;
+    margin-bottom: 0.4rem;
+}
+
+.header p {
+    color: #718096;
+    font-size: 0.95rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: #4a5568;
+    margin-bottom: 0.4rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+input, select {
+    padding: 0.65rem 0.875rem;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #2d3748;
+    outline: none;
+    transition: border 0.2s;
+    background: white;
+}
+
+input:focus, select:focus {
+    border-color: #4299e1;
+}
+
+button {
+    width: 100%;
+    padding: 0.9rem;
+    background: #2b6cb0;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background 0.2s, transform 0.1s;
+    letter-spacing: 0.02em;
+}
+
+button:hover {
+    background: #2c5282;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0px);
+}
+
+.result {
+    margin-top: 2rem;
+    padding: 1.75rem;
+    background: #ebf8ff;
+    border-radius: 12px;
+    text-align: center;
+    border: 1.5px solid #bee3f8;
+}
+
+.result-label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #2c5282;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+}
+
+.price {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #2b6cb0;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.range {
+    font-size: 0.9rem;
+    color: #4a90d9;
+}
+
+.error {
+    margin-top: 1.5rem;
+    padding: 1rem 1.25rem;
+    background: #fff5f5;
+    border-radius: 10px;
+    color: #c53030;
+    font-size: 0.9rem;
+    border: 1.5px solid #fed7d7;
+}
